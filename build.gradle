@@ -57,6 +57,7 @@ publishing {
     }
 
     repositories {
+        mavenCentral()
         maven {
             credentials {
                 username System.properties["gradle.wrapperUser"]
